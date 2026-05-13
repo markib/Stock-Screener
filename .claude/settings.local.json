@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(composer require *)",
+      "Bash(php -m)",
+      "Bash(composer show *)",
+      "Bash(php -r \"require 'vendor/autoload.php'; echo class_exists\\('Filament\\\\Filament'\\) ? 'exists' : 'not found';\")",
+      "Bash(php -r \"require 'vendor/autoload.php'; var_dump\\(class_exists\\('Filament\\\\Facades\\\\Filament'\\)\\); var_dump\\(class_exists\\('Filament\\\\FilamentManager'\\)\\);\")",
+      "Bash(Select-String \"versions\")",
+      "Bash(grep -rn \"namespace Filament\\\\\\\\Forms\\\\\\\\Components\" vendor/filament/forms/src/Components/TextInput.php)",
+      "Bash(dir \"c:\\\\Users\\\\ritika\\\\Desktop\\\\stock-screener\\\\stock-screener-app\\\\app\\\\Services\")"
+    ]
+  }
+}
